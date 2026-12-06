@@ -1,16 +1,28 @@
-# React + Vite
+# StudySpot SRM
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Campus study-space booking prototype built with React, Vite and Firebase. The app has a Google sign-in screen and stores user profile, credit and reservation-related data through Firebase. The public sign-in page was checked; live seat availability and booking were not tested in this review.
 
-Currently, two official plugins are available:
+**[Open StudySpot SRM](https://studyspot-srm.web.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project map
 
-## React Compiler
+| Area | Where to start |
+| --- | --- |
+| Screens and navigation | `src/App.jsx` |
+| Google sign-in and Firebase setup | `src/firebase` |
+| Backend functions | `functions/` |
+| Database access rules | `firestore.rules` |
+| Hosting configuration | `firebase.json` |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the ESLint configuration
+Use a Node version supported by the Vite dependency in `package.json`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+```
+
+The local interface does not make booking data available without a working Firebase setup and an authorized account. Use a separate Firebase project for experiments. Running the local commands does not deploy anything.
